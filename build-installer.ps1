@@ -24,7 +24,8 @@ if (-not (Test-Path -LiteralPath $ffmpegExe)) {
 
 Push-Location $projectDir
 try {
-    py -m PyInstaller --noconfirm --clean --onefile --windowed --icon .\assets\vs-conversor.ico --add-data 'assets\vs-conversor.ico;assets' --add-data 'assets\vs-conversor.png;assets' --name 'Vsy Converter' .\app.py
+    $buildPath = Join-Path $projectDir ('build\package-' + [Guid]::NewGuid().ToString('N'))
+    py -m PyInstaller --noconfirm --workpath $buildPath --onefile --windowed --icon .\assets\vs-conversor.ico --add-data 'assets\vs-conversor.ico;assets' --add-data 'assets\vs-conversor.png;assets' --name 'Vsy Converter' .\app.py
     if ($LASTEXITCODE -ne 0) { throw 'Application packaging failed.' }
 
     $compiler = Join-Path ${env:ProgramFiles(x86)} 'Inno Setup 6\ISCC.exe'

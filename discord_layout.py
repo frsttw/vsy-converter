@@ -41,6 +41,7 @@ def build_discord(tab):
     footer.pack(side='bottom', fill='x')
     tab.scroll.pack(fill='both', expand=True)
     tab.progress = ttk.Progressbar(footer, mode='indeterminate')
+    tab.progress.configure(mode='determinate', value=0)
     tab.progress.pack(fill='x')
     ttk.Label(footer, textvariable=tab.status, style='Hint.TLabel', wraplength=800).pack(anchor='w', pady=10)
     tab.export_button = ttk.Button(footer, text='Prepare for Discord', style='Accent.TButton', command=tab.start)

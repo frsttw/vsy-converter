@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.0 — Visual refresh
+
+- Introduced a graphite and red interface inspired by FrsttBoost.
+- Moved workspace navigation to a persistent sidebar with a clickable frstt.dev credit.
+- Added short page transitions and refined controls, cards, and focus colors.
+
 ## 2.9.0 — English interface
 
 - Translated the complete application interface, status messages, help text, and installer to English.

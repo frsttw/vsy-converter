@@ -4,7 +4,7 @@
   <p><strong>Simple, fast image conversion without a terminal.</strong></p>
 
   ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-6d3cff?style=for-the-badge&logo=windows11&logoColor=white)
-  ![Version](https://img.shields.io/badge/version-2.9.0-b05cff?style=for-the-badge)
+  ![Version](https://img.shields.io/badge/version-3.0.0-ff6179?style=for-the-badge)
   ![ImageMagick](https://img.shields.io/badge/ImageMagick-7.1-8a4fff?style=for-the-badge)
 
   <br><br>
